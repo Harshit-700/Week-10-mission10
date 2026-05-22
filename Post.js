@@ -21,7 +21,7 @@ const postSchema = new mongoose.Schema(
   },
   {
   
-    versionKey: false, s
+    versionKey: false, 
   }
 );
 
